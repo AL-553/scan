@@ -1,0 +1,57 @@
+.authorization-form__sign-in-through-container {
+  display: flex;
+  flex-direction: column;
+  row-gap: 15px;
+}
+
+.authorization-form__sign-in-through-paragraph {
+  font: 16px "Inter-Regular";
+  color: #949494;
+  letter-spacing: 0.3px;
+}
+
+.authorization-form__sign-in-through-buttons-container {
+  display: flex;
+  column-gap: 10px;
+}
+
+.authorization-form__sign-in-through-buttons-container > button {
+  display: flex;
+  width: 96px;
+  height: 31px;
+  background-color: #FFFFFF;
+  border: 1px solid #5970FF82;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.authorization-form__sign-in-through-buttons-container > button:hover {
+  outline: 2px solid #5970FF82;
+}
+
+.authorization-form__sign-in-through-buttons-container > button:first-child {
+  padding: 6px 18px 5px 18px;
+}
+
+.authorization-form__sign-in-through-buttons-container > button:first-child img {
+  width: 59px;
+  height: 19px;
+}
+
+.authorization-form__sign-in-through-buttons-container > button:nth-child(2) {
+  padding: 10px 18px 9px 19px;
+}
+
+.authorization-form__sign-in-through-buttons-container > button:nth-child(2) img {
+  width: 59px;
+  height: 12px;
+}
+
+.authorization-form__sign-in-through-buttons-container > button:last-child {
+  padding: 7px 20px 8px 20px;
+}
+
+.authorization-form__sign-in-through-buttons-container > button:last-child img {
+  width: 56px;
+  height: 16px;
+}

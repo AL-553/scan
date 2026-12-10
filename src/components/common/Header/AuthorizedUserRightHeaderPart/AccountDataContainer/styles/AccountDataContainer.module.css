@@ -1,0 +1,27 @@
+.scan-header__used-company-limit-company-paragraphs-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+  row-gap: 7px;
+}
+
+.scan-header__used-company-paragraph, .header__company-limit-paragraph {
+  font: 10px "Inter-Regular";
+  color: #00000066;
+}
+
+.scan-header__used-company-limit-company-spans-container {
+  display: flex;
+  flex-direction: column;
+  row-gap: 2px;
+}
+
+.scan-header__used-company-span {
+  font: 14px "Inter-Bold";
+}
+
+.scan-header__company-limit-span {
+  font: 14px "Inter-Bold";
+  color: #8AC540;
+}

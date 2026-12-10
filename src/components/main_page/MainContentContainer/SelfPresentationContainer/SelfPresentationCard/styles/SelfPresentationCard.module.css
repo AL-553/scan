@@ -1,0 +1,26 @@
+.self-presentation__card {
+  display: flex;
+  width: 400px;
+  height: 225px;
+  background-color: #FFFFFF;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #00000033;
+  transition: transform 0.5s;
+  flex-direction: column;
+  row-gap: 19px;
+  padding: 30px 21px 46px 20px;
+}
+
+.self-presentation__card_invisible {
+  visibility: hidden;
+}
+
+.self-presentation__card-image {
+  width: 64px;
+  height: 64px;
+}
+
+.self-presentation__card-paragraph {
+  font: 18px "Inter-Regular";
+  letter-spacing: 0.15px;
+}

@@ -1,0 +1,67 @@
+.scan-mc-container__self-presentation-container {
+  display: flex;
+  flex-direction: column;
+  row-gap: 56px;
+  padding: 0 43px 0 51px;
+  margin-bottom: 70px;
+}
+
+.self-presentation__header {
+  height: 68px;
+  font: 45px "Ferry-Black";
+  letter-spacing: 0.15px;
+}
+
+.self-presentation__carousel-container {
+  display: flex;
+  height: 275px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.self-presentation__carousel-left-control-container {
+  background-image: url("../../src/components/main_page/MainContentContainer/SelfPresentationContainer/assets/icons/grey_left_arrow.svg");
+}
+
+.self-presentation__carousel-left-control-container:hover {
+  background-image: url("../../src/components/main_page/MainContentContainer/SelfPresentationContainer/assets/icons/green_left_arrow.svg");
+}
+
+.self-presentation__carousel-left-control-container, .self-presentation__carousel-right-control-container {
+  width: 39px;
+  height: 39px;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  transition: background-image 0.3s;
+  cursor: pointer;
+}
+
+.self-presentation__carousel-controls-preloader {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  background-image: url("../../src/components/main_page/MainContentContainer/SelfPresentationContainer/assets/icons/green_left_arrow.svg"),
+    url("../../src/components/main_page/MainContentContainer/SelfPresentationContainer/assets/icons/green_right_arrow.svg");
+  visibility: hidden;
+}
+
+.self-presentation__cards-container {
+  display: flex;
+  position: absolute;
+  width: 3432px;
+  height: 275px;
+  overflow: hidden;
+  align-items: center;
+  column-gap: 172px;
+  top: 0;
+  padding: 0 86px;
+  margin-left: 43px;
+}
+
+.self-presentation__carousel-right-control-container {
+  background-image: url("../../src/components/main_page/MainContentContainer/SelfPresentationContainer/assets/icons/grey_right_arrow.svg");
+}
+
+.self-presentation__carousel-right-control-container:hover {
+  background-image: url("../../src/components/main_page/MainContentContainer/SelfPresentationContainer/assets/icons/green_right_arrow.svg");
+}

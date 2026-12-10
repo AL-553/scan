@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="39px" height="39px" viewBox="0 0 39 39" version="1.1">
+    <defs>
+        <filter id="alpha" filterUnits="objectBoundingBox" x="0%" y="0%" width="100%" height="100%">
+            <feColorMatrix type="matrix" in="SourceGraphic" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0" />
+        </filter>
+        <mask id="mask0">
+            <g filter="url(#alpha)">
+                <rect x="0" y="0" width="39" height="39" style="fill:rgb(0%,0%,0%);stroke:none;" />
+            </g>
+        </mask>
+        <clipPath id="clip1">
+            <rect x="0" y="0" width="39" height="39" />
+        </clipPath>
+        <g id="surface5" clip-path="url(#clip1)">
+            <path style=" stroke:none;fill-rule:evenodd;fill:rgb(0.784314%,58.039218%,56.862748%);fill-opacity:1;" d="M 11.75 3.25 C 13.257812 3.167969 14.757812 3.25 16.25 3.5 C 20.339844 7.921875 24.257812 12.507812 28 17.25 C 29 18.582031 29 19.917969 28 21.25 C 24.464844 24.847656 21.296875 28.679688 18.5 32.75 C 16.695312 35.210938 14.363281 35.878906 11.5 34.75 C 11.167969 33.917969 11.167969 33.082031 11.5 32.25 C 15.085938 27.996094 18.5 23.578125 21.75 19 C 18.496094 14.589844 15.078125 10.339844 11.5 6.25 C 11.160156 5.203125 11.246094 4.203125 11.75 3.25 Z M 11.75 3.25 " />
+        </g>
+    </defs>
+    <g id="surface1">
+        <use xlink:href="#surface5" mask="url(#mask0)" />
+    </g>
+</svg>

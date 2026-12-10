@@ -1,0 +1,211 @@
+.scan-loader {
+  position: absolute;
+  z-index: 1;
+
+  --loader-span1-transform: none;
+  --loader-span2-transform: none;
+  --loader-span3-transform: none;
+  --loader-span4-transform: none;
+  --loader-span5-transform: none;
+  --loader-span6-transform: none;
+  --loader-span7-transform: none;
+  --loader-span8-transform: none;
+}
+
+.scan-loader_authorization {
+  width: 75px;
+  height: 75px;
+  top: 331.5px;
+  left: 177px;
+}
+
+.scan-loader_header {
+  width: 24px;
+  height: 24px;
+  transform: translateX(50%);
+  top: 48%;
+  right: 50%;
+}
+
+.scan-loader > span:first-child {
+  --loader-span-number: 3;
+}
+
+.scan-loader > span:first-child::before {
+  transform: var(--loader-span1-transform);
+}
+
+.scan-loader > span:nth-child(2) {
+  --loader-span-number: 4;
+}
+
+.scan-loader > span:nth-child(2)::before {
+  transform: var(--loader-span2-transform);
+}
+
+.scan-loader > span:nth-child(3) {
+  --loader-span-number: 5;
+}
+
+.scan-loader > span:nth-child(3)::before {
+  transform: var(--loader-span3-transform);
+}
+
+.scan-loader > span:nth-child(4) {
+  --loader-span-number: 6;
+}
+
+.scan-loader > span:nth-child(4)::before {
+  transform: var(--loader-span4-transform);
+}
+
+.scan-loader > span:nth-child(5) {
+  --loader-span-number: 7;
+}
+
+.scan-loader > span:nth-child(5)::before {
+  transform: var(--loader-span5-transform);
+}
+
+.scan-loader > span:nth-child(6) {
+  --loader-span-number: 8;
+}
+
+.scan-loader > span:nth-child(6)::before {
+  transform: var(--loader-span6-transform);
+}
+
+.scan-loader > span:nth-child(7) {
+  --loader-span-number: 1;
+}
+
+.scan-loader > span:nth-child(7)::before {
+  transform: var(--loader-span7-transform);
+}
+
+.scan-loader > span:last-child {
+  --loader-span-number: 2;
+}
+
+.scan-loader > span:last-child::before {
+  transform: var(--loader-span8-transform);
+}
+
+.scan-loader > span {
+  display: block;
+  transform: rotate(calc(45deg * var(--loader-span-number)));
+}
+
+.scan-loader > span::before {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  transition: transform 0.2s;
+  will-change: contents;
+}
+
+.scan-loader__circle-container_big::before {
+  content: url("../../src/components/common/Loader/assets/icons/grey_empty_circle_big.svg");
+}
+
+.scan-loader__circle-container_small::before {
+  content: url("../../src/components/common/Loader/assets/icons/grey_empty_circle_small.svg");
+}
+
+@keyframes loader {
+  0% {
+    --loader-span6-transform: scale(0.7, 0.7);
+    --loader-span7-transform: scale(0.8, 0.8);
+    --loader-span8-transform: scale(0.9, 0.9);
+    --loader-span1-transform: scale(1, 1);
+    --loader-span2-transform: scale(1.1, 1.1);
+    --loader-span3-transform: scale(1.2, 1.2);
+    --loader-span4-transform: scale(1.3, 1.3);
+    --loader-span5-transform: scale(0.6, 0.6);
+  }
+  12.5% {
+    --loader-span6-transform: scale(0.6, 0.6);
+    --loader-span7-transform: scale(0.7, 0.7);
+    --loader-span8-transform: scale(0.8, 0.8);
+    --loader-span1-transform: scale(0.9, 0.9);
+    --loader-span2-transform: scale(1, 1);
+    --loader-span3-transform: scale(1.1, 1.1);
+    --loader-span4-transform: scale(1.2, 1.2);
+    --loader-span5-transform: scale(1.3, 1.3);
+  }
+  25% {
+    --loader-span6-transform: scale(1.3, 1.3);
+    --loader-span7-transform: scale(0.6, 0.6);
+    --loader-span8-transform: scale(0.7, 0.7);
+    --loader-span1-transform: scale(0.8, 0.8);
+    --loader-span2-transform: scale(0.9, 0.9);
+    --loader-span3-transform: scale(1, 1);
+    --loader-span4-transform: scale(1.1, 1.1);
+    --loader-span5-transform: scale(1.2, 1.2);
+  }
+  37.5% {
+    --loader-span6-transform: scale(1.2, 1.2);
+    --loader-span7-transform: scale(1.3, 1.3);
+    --loader-span8-transform: scale(0.6, 0.6);
+    --loader-span1-transform: scale(0.7, 0.7);
+    --loader-span2-transform: scale(0.8, 0.8);
+    --loader-span3-transform: scale(0.9, 0.9);
+    --loader-span4-transform: scale(1, 1);
+    --loader-span5-transform: scale(1.1, 1.1);
+  }
+  50% {
+    --loader-span6-transform: scale(1.1, 1.1);
+    --loader-span7-transform: scale(1.2, 1.2);
+    --loader-span8-transform: scale(1.3, 1.3);
+    --loader-span1-transform: scale(0.6, 0.6);
+    --loader-span2-transform: scale(0.7, 0.7);
+    --loader-span3-transform: scale(0.8, 0.8);
+    --loader-span4-transform: scale(0.9, 0.9);
+    --loader-span5-transform: scale(1, 1);
+  }
+  62.5% {
+    --loader-span6-transform: scale(1, 1);
+    --loader-span7-transform: scale(1.1, 1.1);
+    --loader-span8-transform: scale(1.2, 1.2);
+    --loader-span1-transform: scale(1.3, 1.3);
+    --loader-span2-transform: scale(0.6, 0.6);
+    --loader-span3-transform: scale(0.7, 0.7);
+    --loader-span4-transform: scale(0.8, 0.8);
+    --loader-span5-transform: scale(0.9, 0.9);
+  }
+  75% {
+    --loader-span6-transform: scale(0.9, 0.9);
+    --loader-span7-transform: scale(1, 1);
+    --loader-span8-transform: scale(1.1, 1.1);
+    --loader-span1-transform: scale(1.2, 1.2);
+    --loader-span2-transform: scale(1.3, 1.3);
+    --loader-span3-transform: scale(0.6, 0.6);
+    --loader-span4-transform: scale(0.7, 0.7);
+    --loader-span5-transform: scale(0.8, 0.8);
+  }
+  87.5% {
+    --loader-span6-transform: scale(0.8, 0.8);
+    --loader-span7-transform: scale(0.9, 0.9);
+    --loader-span8-transform: scale(1, 1);
+    --loader-span1-transform: scale(1.1, 1.1);
+    --loader-span2-transform: scale(1.2, 1.2);
+    --loader-span3-transform: scale(1.3, 1.3);
+    --loader-span4-transform: scale(0.6, 0.6);
+    --loader-span5-transform: scale(0.7, 0.7);
+  }
+  100% {
+    --loader-span6-transform: scale(0.7, 0.7);
+    --loader-span7-transform: scale(0.8, 0.8);
+    --loader-span8-transform: scale(0.9, 0.9);
+    --loader-span1-transform: scale(1, 1);
+    --loader-span2-transform: scale(1.1, 1.1);
+    --loader-span3-transform: scale(1.2, 1.2);
+    --loader-span4-transform: scale(1.3, 1.3);
+    --loader-span5-transform: scale(0.6, 0.6);
+  }
+}
+
+.scan-loader_animation-playing {
+  animation: loader 1.2s linear(0.0, 0.0, 0.0, 0.0) infinite backwards;
+}

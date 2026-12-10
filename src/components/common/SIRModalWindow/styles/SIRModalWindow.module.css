@@ -1,0 +1,38 @@
+.scan-mw-container__modal-window {
+  display: flex;
+  width: 518px;
+  background-color: white;
+  border-radius: 12px;
+  transform: translateY(-50%);
+  flex-direction: column;
+  row-gap: 20px;
+  top: 50%;
+  padding: 14px;
+  margin: 0 auto;
+}
+
+.scan-mw-container__modal-window_time-expire {
+  height: 163px;
+}
+
+.scan-mw-container__modal-window_data-deletion {
+  height: 184px;
+}
+
+.sir-modal-window__header {
+  font: bold 25px "Calibri";
+  text-align: center;
+}
+
+.sir-modal-window__cross-icon {
+  position: absolute;
+  width: 17px;
+  height: 17px;
+  cursor: pointer;
+  top: 7px;
+  right: 7px;
+}
+
+.sir-modal-window__paragraph {
+  font: 17px "Calibri";
+}

@@ -1,0 +1,26 @@
+.authorization-container__form {
+  width: 429px;
+  height: 657px;
+  background-color: #FFFFFF;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #00000026;
+  padding: 25px 25px 39px 25px;
+}
+
+.scan-authorization-container__form::before {
+  content: url("../../src/components/authorization_page/AuthorizationContentContainer/AuthorizationForm/assets/icons/lock_icon.svg");
+  position: absolute;
+  top: -54px;
+  left: -52px;
+}
+
+.authorization-form__recover-password-paragraph {
+  font: 14px "Inter-Regular";
+  color: #5970FF;
+  letter-spacing: 0.3px;
+  text-align: center;
+  text-decoration: underline solid #5970FF 1px;
+  text-underline-offset: 3px;
+  cursor: pointer;
+  margin-bottom: 75px;
+}

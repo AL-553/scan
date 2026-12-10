@@ -1,0 +1,36 @@
+.scan-header__account-info-container {
+  display: flex;
+  align-items: center;
+  column-gap: 4px;
+}
+
+.scan-header__user-name-sign-out-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  row-gap: 3px;
+}
+
+.scan-header__user-name-paragraph {
+  font: 14px "Inter-Regular";
+  opacity: 0.7;
+}
+
+.scan-header__sign-out-paragraph {
+  font: 10px "Inter-Regular";
+  opacity: 0.4;
+  cursor: pointer;
+}
+
+.scan-header__sign-out-paragraph:hover {
+  color: #029491;
+  opacity: 1;
+}
+
+.scan-header__user-image-container {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}

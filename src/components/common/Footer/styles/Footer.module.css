@@ -1,0 +1,23 @@
+.scan-footer__image {
+  width: 141px;
+  height: 87px;
+  object-fit: cover;
+}
+
+.scan-footer__contact-info-copyright-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.scan-footer__contact-info-paragraph {
+  font: 14px "Inter-Regular";
+  color: #FFFFFF;
+  text-align: end;
+}
+
+.scan-footer__copyright-paragraph {
+  font: 12px "Inter-Regular";
+  color: #FFFFFF;
+}

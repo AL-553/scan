@@ -1,0 +1,10 @@
+.scan-header__logo-menu-container {
+  display: flex;
+  column-gap: 657.5px;
+}
+
+.scan-header__logo {
+  width: 141px;
+  height: 58px;
+  object-fit: cover;
+}

@@ -1,0 +1,17 @@
+.scan-mc-container__plans-container {
+  display: flex;
+  flex-direction: column;
+  row-gap: 56px;
+  padding: 0 60px 118px 60px;
+}
+
+.plans-container__header {
+  height: 68px;
+  font: 45px "Ferry-Black";
+  letter-spacing: 0.15px;
+}
+
+.plans-container__cards-container {
+  display: flex;
+  justify-content: space-between;
+}

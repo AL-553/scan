@@ -1,0 +1,159 @@
+.plans-container__first-card, .plans-container__second-card, .plans-container__third-card {
+  width: 415px;
+  height: 540px;
+  background-color: #FFFFFF;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #00000033;
+}
+
+.plans-container__first-card:hover {
+  outline: 2px solid #FFB64F;
+}
+
+.plans-container__second-card:hover {
+  outline: 2px solid #7CE3E1;
+}
+
+.plans-container__third-card:hover {
+  outline: 2px solid #000000;
+}
+
+.plan-card__first-card-header, .plan-card__second-card-header, .plan-card__third-card-header {
+  display: flex;
+  height: 132px;
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+  justify-content: space-between;
+}
+
+.plan-card__first-card-header {
+  background-color: #FFB64F;
+  padding: 11px 16px 34px 30px;
+}
+
+.plan-card__second-card-header {
+  background-color: #7CE3E1;
+  padding: 0 12px 9px 30px;
+}
+
+.plan-card__third-card-header {
+  background-color: #000000;
+  padding: 23px 5px 29px 30px;
+}
+
+.plan-card__first-card-header-text-container, .plan-card__second-card-header-text-container, .plan-card__third-card-header-text-container {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+
+.plan-card__first-card-header-text-container {
+  padding-top: 19px;
+}
+
+.plan-card__second-card-header-text-container {
+  padding-top: 30px;
+} 
+
+.plan-card__third-card-header-text-container {
+  padding-top: 7px;
+}
+
+.plan-card__first-second-card-text-header, .plan-card__third-card-text-header {
+  font: 30px "Inter-Medium";
+  letter-spacing: 0.15px;
+}
+
+.plan-card__third-card-text-header, .plan-card__third-card-description-paragraph {
+  color: #FFFFFF;
+}
+
+.plan-card__first-second-card-description-paragraph, .plan-card__third-card-description-paragraph {
+  font: 18px "Inter-Regular";
+  letter-spacing: 0.15px;
+}
+
+.plan-card__bulb-icon {
+  width: 92px;
+  height: 83px;
+}
+
+.plan-card__target-icon {
+  width: 115px;
+  height: 123px;
+  object-fit: none;
+}
+
+.plan-card__body {
+  height: 408px;
+  padding: 33px 15px 17px 30px;
+}
+
+.plan-card__first-second-card-main-price-span, .plan-card__third-card-main-price-span {
+  display: inline-block;
+  font: 30px "Inter-Medium";
+  letter-spacing: 0.15px;
+}
+
+.plan-card__first-second-card-main-price-span {
+  margin: 0 19px 10px 0;
+}
+
+.plan-card__third-card-main-price-span {
+  margin: 0 19px 91px 0;
+}
+
+.plan-card__main-price-span {
+  font: 25px "Inter-Medium";
+  letter-spacing: 0.15px;
+  text-decoration: line-through solid #000000 2px;
+  opacity: 0.5;
+  bottom: 2px;
+}
+
+.plan-card__optional-payment-paragraph {
+  font: 18px "Inter-Regular";
+  margin-bottom: 59px;
+}
+
+.plan-card__plan-includes-paragraph {
+  font: 20px "Inter-Medium";
+  letter-spacing: 0.15px;
+  margin-bottom: 10px;
+}
+
+.plan-card__options-list {
+  list-style: none;
+  margin-bottom: 55px;
+}
+
+.plan-card__options-list > li {
+  font: 18px "Inter-Regular";
+  letter-spacing: 0.15px;
+}
+
+.plan-card__options-list > li:not(:last-child) {
+  margin-bottom: 5px;
+}
+
+.plan-card__options-list > li::before {
+  content: url("../../src/components/main_page/MainContentContainer/PlansContainer/PlanCard/assets/icons/green_tick.svg");
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+.plan-card__button {
+  width: 355px;
+  background-color: #5970FF;
+  border: none;
+  border-radius: 5px;
+  font: 20px "Inter-Regular";
+  color: #FFFFFF;
+  letter-spacing: 0.15px;
+  cursor: pointer;
+  padding: 18px 120px 17px 123px;
+}
+
+.plan-card__button:hover {
+  background-color: #5E6ECF;
+}

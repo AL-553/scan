@@ -1,0 +1,14 @@
+.scan-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 17px 60px 18px 60px;
+}
+
+.scan-footer {
+  display: flex;
+  height: 137px;
+  background-color: #029491;
+  justify-content: space-between;
+  padding: 25px 43px 25px 60px;
+}

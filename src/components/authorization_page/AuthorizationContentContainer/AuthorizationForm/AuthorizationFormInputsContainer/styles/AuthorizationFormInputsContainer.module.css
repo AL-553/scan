@@ -1,0 +1,13 @@
+.authorization-form__login-input-container, .authorization-form__password-input-container {
+  display: flex;
+  flex-direction: column;
+  row-gap: 15px;
+}
+
+.authorization-form__login-input-container {
+  margin-bottom: 40px;
+}
+
+.authorization-form__password-input-container {
+  margin-bottom: 65px;
+}

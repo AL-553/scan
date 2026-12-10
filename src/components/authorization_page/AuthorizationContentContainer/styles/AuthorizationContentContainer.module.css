@@ -1,0 +1,18 @@
+.scan-mc-container__authorization-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 141px 55px 60px;
+}
+
+.authorization-container__header {
+  font: 40px "Ferry-Black";
+  letter-spacing: 0.3px;
+  margin-bottom: 35px;
+}
+
+.authorization-container__people-key-image {
+  display: block;
+  width: 515px;
+  height: 495px;
+  margin: 0 auto;
+}

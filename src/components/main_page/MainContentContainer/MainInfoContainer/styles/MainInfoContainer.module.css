@@ -1,0 +1,48 @@
+.scan-mc-container__main-info-container {
+  display: flex;
+  height: 620px;
+  justify-content: space-between;
+  padding: 51px 60px 0 60px;
+  margin-bottom: 109px;
+}
+
+.main-info-container__text-button-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.main-info-container__text-button-container > a {
+  width: fit-content;
+}
+
+.main-info-container__main-header {
+  font: 60px "Ferry-Black";
+  letter-spacing: 0.15px;
+  margin-bottom: 20px;
+}
+
+.main-info-container__description-paragraph {
+  font: 20px "Inter-Regular";
+  margin-bottom: 70px;
+}
+
+.main-info-container__request-data-button {
+  width: fit-content;
+  background-color: #5970FF;
+  font: 22px "Inter-Medium";
+  letter-spacing: 0.15px;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 14px 64px 18px 63px;
+}
+
+.main-info-container__request-data-button:hover {
+  background-color: #5E6ECF;
+}
+
+.main-info-container__image {
+  width: 629px;
+  height: 593px;
+}

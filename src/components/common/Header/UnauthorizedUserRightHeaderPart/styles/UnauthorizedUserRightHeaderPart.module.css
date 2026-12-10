@@ -1,0 +1,39 @@
+.scan-header__authorization-container {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+}
+
+.scan-header__registration-anchor {
+  font: 14px "Inter-Regular";
+  letter-spacing: 0.15px;
+  opacity: 0.4;
+  cursor: pointer;
+}
+
+.scan-header__registration-anchor:hover {
+  text-decoration: underline solid #029491 1px;
+  text-underline-offset: 2px;
+}
+
+.scan-header__hr {
+  height: 26px;
+  border-right: 1px solid #029491;
+  border-left: 1px solid #029491;
+  opacity: 0.6;
+  margin: 0 20px 0 18px;
+}
+
+.scan-header__sign-in-button {
+  font: 14px "Inter-Medium";
+  letter-spacing: 0.15px;
+  background-color: #7CE3E1;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 4px 10px 5px 12px;
+}
+
+.scan-header__sign-in-button:hover {
+  background-color: #64D1CF;
+}

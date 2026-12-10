@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": ".",
+    "module": "es2022",
+    "target": "es2022",
+    "jsx": "react-jsx",
+    "allowJs": true,
+    "moduleResolution": "bundler",
+    "strict": true,
+    "allowSyntheticDefaultImports": true,
+    "noImplicitAny": false,
+    "paths": {
+      "@src/store/slices/*": ["./src/store/slices/*"],
+      "@src/types": ["./src/types.ts"],
+      "@src/utils/*": ["./src/utils/*"],
+      "@src/scripts/contexts": ["./src/scripts/contexts.ts"],
+      "@src/components/common/Loader/Loader": ["./src/components/common/Loader/Loader.tsx"]
+    }
+  },
+  "include": ["src/**/*", "globals.d.ts"]
+}

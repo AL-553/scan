@@ -1,0 +1,20 @@
+.scan-header__account-company-info-container {
+  display: flex;
+  column-gap: 128px;
+}
+
+.scan-header__company-info-container {
+  display: flex;
+  min-width: 154px;
+  height: 63px;
+  background-color: #D9D9D94d;
+  border-radius: 5px;
+  align-items: center;
+  column-gap: 9px;
+  padding: 12px 8px 15px 10px;
+}
+
+.scan-header__error-message-paragraph {
+  font: 10px "Inter-Regular";
+  color: red;
+}

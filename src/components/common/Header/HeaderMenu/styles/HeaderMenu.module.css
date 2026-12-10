@@ -1,0 +1,28 @@
+.scan-header__menu-container {
+  display: flex;
+  align-items: center;
+}
+
+.scan-header__menu-links-container {
+  display: flex;
+  column-gap: 49px;
+  list-style: none;
+}
+
+.scan-header__menu-links-container a {
+  font: 14px "Inter-Regular";
+  letter-spacing: 0.15px;
+}
+
+.scan-header__menu-links-container li:first-child a {
+  color: #000000;
+  text-decoration: none;
+}
+
+.scan-header__menu-links-container li:not(:first-child) a {
+  cursor: pointer;
+}
+
+.scan-header__menu-links-container li:not(:first-child) a:hover, .scan-header__navigation-anchor_link-display:first-child:hover {
+  color: #029491;
+}
