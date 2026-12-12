@@ -1,7 +1,7 @@
 {
   "compilerOptions": {
-    "rootDir": "src",
-    "outDir": ".",
+    "rootDir": ".",
+    "outDir": "build",
     "module": "es2022",
     "target": "es2022",
     "jsx": "react-jsx",
