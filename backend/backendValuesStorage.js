@@ -1,5 +1,3 @@
-const fs = require("node:fs");
-const path = require("node:path");
 const mysql = require("../node_modules/mysql2/promise");
 
 const connectionsPool = mysql.createPool({
@@ -7,10 +5,6 @@ const connectionsPool = mysql.createPool({
     user: "al171_scan_db",
     database: "al171_scan_db",
     password: "11pfd7gHee",
-    ssl: {
-        key: fs.readFileSync(path.join(__dirname, "ssl", "ssl_key.key")),
-        cert: fs.readFileSync(path.join(__dirname, "ssl", "ssl_certificate.crt"))
-    },
     connectionLimit: 20,
     waitForConnections: true,
     queueLimit: 20,

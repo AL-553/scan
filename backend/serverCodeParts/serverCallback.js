@@ -14,12 +14,12 @@ async function serverCallback(serverRequest, serverResponse) {
     serverRequest.on("aborted", () => {
         console.log("| Произошла ошибка. Запрос к серверу был прерван |");
     });
-    if((serverRequest.url === "/" || serverRequest.url === "https://localhost:3000/" || serverRequest.url === "https://127.0.0.1:3000/" || serverRequest.url ===
+    if((serverRequest.url === "/" || serverRequest.url === "http://localhost:3000/" || serverRequest.url === "http://127.0.0.1:3000/" || serverRequest.url ===
     "/index.html") && serverRequest.method === "GET") {
         rootGetRequestHandler(serverResponse);
     }
-    else if((serverRequest.url === "/authorization" || serverRequest.url === "https://localhost:3000/authorization" || serverRequest.url ===
-    "https://127.0.0.1:3000/authorization") && serverRequest.method === "GET") {
+    else if((serverRequest.url === "/authorization" || serverRequest.url === "http://localhost:3000/authorization" || serverRequest.url ===
+    "http://127.0.0.1:3000/authorization") && serverRequest.method === "GET") {
         if(serverRequest.headers.cookie) {
             ATCookieAvailabilityHandler(serverRequest, serverResponse, "/authorization");
         }
@@ -27,9 +27,9 @@ async function serverCallback(serverRequest, serverResponse) {
             rootGetRequestHandler(serverResponse);
         }
     }
-    else if((serverRequest.url === "/" || serverRequest.url === "https://localhost:3000/" || serverRequest.url === "https://127.0.0.1:3000/" ||
-    serverRequest.url === "/index.html" || serverRequest.url === "/authorization" || serverRequest.url === "https://localhost:3000/authorization" || serverRequest.url ===
-    "https://127.0.0.1:3000/authorization") && serverRequest.method !== "GET") {
+    else if((serverRequest.url === "/" || serverRequest.url === "http://localhost:3000/" || serverRequest.url === "http://127.0.0.1:3000/" ||
+    serverRequest.url === "/index.html" || serverRequest.url === "/authorization" || serverRequest.url === "http://localhost:3000/authorization" || serverRequest.url ===
+    "http://127.0.0.1:3000/authorization") && serverRequest.method !== "GET") {
         serverResponse.statusCode = 400;
         serverResponse.end();
     }
@@ -41,8 +41,8 @@ async function serverCallback(serverRequest, serverResponse) {
             ATCookieAbsenceHandler(serverRequest, serverResponse);
         }
     }
-    else if(serverRequest.url === "/login" && serverRequest.method !== "POST" || serverRequest.url === "https://localhost:3000/login" || serverRequest.url ===
-    "https://127.0.0.1:3000/login") {
+    else if(serverRequest.url === "/login" && serverRequest.method !== "POST" || serverRequest.url === "http://localhost:3000/login" || serverRequest.url ===
+    "http://127.0.0.1:3000/login") {
         serverResponse.statusCode = 400;
         serverResponse.end();
     }
@@ -145,8 +145,8 @@ async function serverCallback(serverRequest, serverResponse) {
             serverResponse.end("not signed in");
         }
     }
-    else if(serverRequest.url === "/get_sign_in_state" && serverRequest.method !== "POST" || serverRequest.url === "https://localhost:3000/get_sign_in_state" ||
-    serverRequest.url === "https://127.0.0.1:3000/get_sign_in_state") {
+    else if(serverRequest.url === "/get_sign_in_state" && serverRequest.method !== "POST" || serverRequest.url === "http://localhost:3000/get_sign_in_state" ||
+    serverRequest.url === "http://127.0.0.1:3000/get_sign_in_state") {
         serverResponse.statusCode = 400;
         serverResponse.end();
     }

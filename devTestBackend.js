@@ -71,7 +71,7 @@ process.on("SIGINT", async () => {
             serverObject.listen(process.env.SERVER_PORT || 3000, process.env.SERVER_HOST || "127.0.0.1", () => {
                 isServerListening = true;
                 if(process.env.NODE_ENV === "development") {
-                    console.log("Server has successfully started at https://localhost:3000/");
+                    console.log("Server has successfully started at http://localhost:3000/");
                     if(!backendValuesObject.wasWebpackError) {
                         console.log("Проект готов к разработке");
                         backendValuesObject.wasPRMessageAppeared = true;

@@ -17,7 +17,7 @@ async function serverSignInResetter(abortSignalTimeoutDelay) {
     let serverResponse;
 
     try {
-        serverResponse = await fetch("https://localhost:3000/reset-sign-in", { method: "POST", signal: AbortSignal.timeout(abortSignalTimeoutDelay) });
+        serverResponse = await fetch("http://localhost:3000/reset-sign-in", { method: "POST", signal: AbortSignal.timeout(abortSignalTimeoutDelay) });
     }
     catch(SRErrorAboutRSIRequest) {
         if(SRErrorAboutRSIRequest.name === "TimeoutError") {

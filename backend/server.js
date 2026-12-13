@@ -1,13 +1,12 @@
-const https = require("node:https");
+const http = require("node:http");
 
 const backendValuesObject = require("./backendValuesStorage.js");
-const { serverOptionsObject } = require("./serverCodeParts/constants/serverConstants.js");
 const serverCallback = require("./serverCodeParts/serverCallback.js");
 
 const connectionsPool = backendValuesObject.connectionsPool;
 const webpackForDevClosing = backendValuesObject.webpackForDevClosing;
 const connectionsPoolCloser = backendValuesObject.connectionsPoolCloser;
-const serverObject = https.createServer(serverOptionsObject, serverCallback);
+const serverObject = http.createServer(serverCallback);
 
 serverObject.on("clientError", (serverClientError, socket) => {
     console.log(`| Произошла ошибка. Ошибка в работе клиента\n${serverClientError} |`);
