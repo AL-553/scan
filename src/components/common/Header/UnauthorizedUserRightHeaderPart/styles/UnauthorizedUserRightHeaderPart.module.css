@@ -4,14 +4,14 @@
   margin-left: auto;
 }
 
-.scan-header__registration-anchor {
+.scan-header__sign-up-page-go-anchor {
   font: 14px "Inter-Regular";
   letter-spacing: 0.15px;
   opacity: 0.4;
   cursor: pointer;
 }
 
-.scan-header__registration-anchor:hover {
+.scan-header__sign-up-page-go-anchor:hover {
   text-decoration: underline solid #029491 1px;
   text-underline-offset: 2px;
 }

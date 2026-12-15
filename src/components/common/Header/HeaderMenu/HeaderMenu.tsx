@@ -27,7 +27,7 @@ function HeaderMenu(): JSX.Element {
   return (
     <nav className={styles["scan-header__menu-container"]}>
       <ul className={styles["scan-header__menu-links-container"]}>
-        <li>{mainPageLinkDisplayState ? (<Link className={styles["scan-header__navigation-anchor_link-display"]} to="/">Главная</Link>) : (<a>Главная</a>)}</li>
+        <li>{mainPageLinkDisplayState ? (<Link className={styles["scan-header__main-page-go-anchor_link-display"]} to="/">Главная</Link>) : (<a>Главная</a>)}</li>
         <li><a>Тарифы</a></li>
         <li><a>FAQ</a></li>
       </ul>

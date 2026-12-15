@@ -23,6 +23,6 @@
   cursor: pointer;
 }
 
-.scan-header__menu-links-container li:not(:first-child) a:hover, .scan-header__navigation-anchor_link-display:first-child:hover {
+.scan-header__menu-links-container li:not(:first-child) a:hover, .scan-header__main-page-go-anchor_link-display:first-child:hover {
   color: #029491;
 }
