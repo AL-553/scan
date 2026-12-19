@@ -5,6 +5,7 @@ const connectionsPool = mysql.createPool({
     user: "al171_scan_db",
     database: "al171_scan_db",
     password: "11pfd7gHee",
+    allowPublicKeyRetrieval: true,
     connectionLimit: 20,
     waitForConnections: true,
     queueLimit: 20,

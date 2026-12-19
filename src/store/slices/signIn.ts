@@ -1,8 +1,8 @@
-import { ActionReducerMapBuilder, AsyncThunk, AsyncThunkConfig, createAsyncThunk, createSlice, GetThunkAPI } from "@reduxjs/toolkit";
+import { ActionReducerMapBuilder, AsyncThunk, AsyncThunkConfig, createAsyncThunk, createSlice, GetThunkAPI, Reducer } from "@reduxjs/toolkit";
 import {
     IResetSISPropertyAction,
     IScanApiAccountDataResponse,
-    ISignInInitialState,
+    ISignInSliceState,
     ISignInThunkPCArgument,
     TGSSRFulfilledAction,
     TSIRRejectedActionObject
@@ -218,63 +218,63 @@ const GSSRequestSendAction: AsyncThunk<any, string, AsyncThunkConfig> = createAs
         }
     }
 });
-const initialState: ISignInInitialState = {
-    signInState: "not signed in",
-    accountDataDisplayState: "not display"
-};
-const signInSlice = createSlice({
-    name: "signIn",
-    initialState,
-    reducers: {
-        setSignInCompleted(state) {
-            state.signInState = "signed in";
-        },
-        setAccountDataDisplay(state) {
-            state.accountDataDisplayState = "display";
-        },
-        resetSignInStateProperty(state, action: IResetSISPropertyAction) {
-            const stateProperty: string = action.payload;
+// const initialState: ISignInSliceState = {
+//     signInState: "not signed in",
+//     accountDataDisplayState: "not display"
+// };
+// const signInSlice = createSlice({
+//     name: "signIn",
+//     initialState,
+//     reducers: {
+//         setSignInCompleted(state) {
+//             state.signInState = "signed in";
+//         },
+//         setAccountDataDisplay(state) {
+//             state.accountDataDisplayState = "display";
+//         },
+//         resetSignInStateProperty(state, action: IResetSISPropertyAction) {
+//             const stateProperty: string = action.payload;
 
-            state[stateProperty] = initialState[stateProperty];
-        }
-    },
-    extraReducers: (builder: ActionReducerMapBuilder<ISignInInitialState>) => {
-        builder.addCase(signInRequestSendAction.pending, (state) => {
-            state.signInState = "waiting to sign in";
-        }).addCase(signInRequestSendAction.rejected, (state, action: TSIRRejectedActionObject) => {
-            if(action.payload === 401) {
-                state.signInState = `not signed in (responseData = "${action.payload}")`;
-            }
-            else if(action.payload === "wrong login" || action.payload === "wrong password") {
-                state.signInState = `not signed in (${action.payload})`;
-            }
-            else {
-                state.signInState = "received signing in error";
-            }
-        }).addCase(signInRequestSendAction.fulfilled, (state) => {
-            state.signInState = "signed in";
-        }).addCase(accountDataRequestSendAction.pending, (state) => {
-            state.accountDataDisplayState = "waiting to receive account data";
-        }).addCase(accountDataRequestSendAction.rejected, (state) => {
-            state.accountDataDisplayState = "received error";
-        }).addCase(accountDataRequestSendAction.fulfilled, (state) => {
-            state.accountDataDisplayState = "display";
-        }).addCase(GSSRequestSendAction.pending, (state) => {
-            state.signInState = "waiting to receipt sign in state data";
-        }).addCase(GSSRequestSendAction.rejected, (state) => {
-            state.signInState = "received sign in state getting error";
-        }).addCase(GSSRequestSendAction.fulfilled, (state, action: TGSSRFulfilledAction) => {
-            if(action.payload) {
-                state.signInState = "signed in";
-            }
-            else {
-                state.signInState = "not signed in";
-            }
-        }).addDefaultCase((state) => state);
-    }
-});
-const { setSignInCompleted, setAccountDataDisplay, resetSignInStateProperty } = signInSlice.actions;
-const signInReducer = signInSlice.reducer;
+//             state[stateProperty] = initialState[stateProperty];
+//         }
+//     },
+//     extraReducers: (builder: ActionReducerMapBuilder<ISignInSliceState>) => {
+//         builder.addCase(signInRequestSendAction.pending, (state) => {
+//             state.signInState = "waiting to sign in";
+//         }).addCase(signInRequestSendAction.rejected, (state, action: TSIRRejectedActionObject) => {
+//             if(action.payload === 401) {
+//                 state.signInState = `not signed in (responseData = "${action.payload}")`;
+//             }
+//             else if(action.payload === "wrong login" || action.payload === "wrong password") {
+//                 state.signInState = `not signed in (${action.payload})`;
+//             }
+//             else {
+//                 state.signInState = "signing in error occured";
+//             }
+//         }).addCase(signInRequestSendAction.fulfilled, (state) => {
+//             state.signInState = "signed in";
+//         }).addCase(accountDataRequestSendAction.pending, (state) => {
+//             state.accountDataDisplayState = "waiting to get account data";
+//         }).addCase(accountDataRequestSendAction.rejected, (state) => {
+//             state.accountDataDisplayState = "account data receiving error occured";
+//         }).addCase(accountDataRequestSendAction.fulfilled, (state) => {
+//             state.accountDataDisplayState = "display";
+//         }).addCase(GSSRequestSendAction.pending, (state) => {
+//             state.signInState = "waiting to get sign in state data";
+//         }).addCase(GSSRequestSendAction.rejected, (state) => {
+//             state.signInState = "sign in state receiving error occured";
+//         }).addCase(GSSRequestSendAction.fulfilled, (state, action: TGSSRFulfilledAction) => {
+//             if(action.payload) {
+//                 state.signInState = "signed in";
+//             }
+//             else {
+//                 state.signInState = "not signed in";
+//             }
+//         }).addDefaultCase((state) => state);
+//     }
+// });
+// const { setSignInCompleted, setAccountDataDisplay, resetSignInStateProperty } = signInSlice.actions;
+// const signInReducer: Reducer<ISignInSliceState> = signInSlice.reducer;
 
-export { signInRequestSendAction, setSignInCompleted, accountDataRequestSendAction, setAccountDataDisplay, GSSRequestSendAction, resetSignInStateProperty };
-export default signInReducer
+// export { signInRequestSendAction, setSignInCompleted, accountDataRequestSendAction, setAccountDataDisplay, GSSRequestSendAction, resetSignInStateProperty };
+// export default signInReducer

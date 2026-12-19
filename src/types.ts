@@ -73,7 +73,9 @@ interface IPasswordInputSliceState {
     isEyeIconVisible: boolean
 }
 interface ISignInSliceState {
-    signInState: string,
+    signInState: string
+}
+interface IADDisplayingSliceState {
     accountDataDisplayState: string
 }
 interface ISIRModalWindowSliceState {
@@ -98,6 +100,7 @@ interface IReduxStoreState {
     signInInputs: ISignInInputsSliceState,
     passwordInput: IPasswordInputSliceState,
     signIn: ISignInSliceState
+    accountDataDisplaying: IADDisplayingSliceState
     SIRModalWindow: ISIRModalWindowSliceState,
     localStorageSignInRemoval: ILocalStorageSignInRemovalSliceState,
     loaderAnimation: ILoaderAnimationSliceState,
@@ -110,10 +113,6 @@ interface IScanApiAccountDataResponseEventFilters {
 }
 interface IScanApiAccountDataResponse {
     eventFiltersInfo: IScanApiAccountDataResponseEventFilters
-}
-interface ISignInInitialState {
-    signInState: string,
-    accountDataDisplayState: string
 }
 interface IResetSISPropertyAction {
     payload: string,
@@ -139,10 +138,10 @@ export {
     IPlanCardProps,
     ISignInInputsSliceState,
     ISignInSliceState,
+    IADDisplayingSliceState,
     IReduxStoreState,
     IScanApiAccountDataResponse,
     ISignInThunkPCArgument,
-    ISignInInitialState,
     IResetSISPropertyAction,
     IFormInputsContextObject,
     ISPCPropObject,

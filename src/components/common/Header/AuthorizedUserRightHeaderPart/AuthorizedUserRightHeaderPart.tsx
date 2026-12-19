@@ -13,9 +13,9 @@ function AuthorizedUserRightHeaderPart(): JSX.Element {
   return (
     <div className={styles["scan-header__account-company-info-container"]}>
       <div className={styles["scan-header__company-info-container"]}>
-        {accountDataDisplayState === "display" ? (<AccountData />) : accountDataDisplayState === "received error" ? (<p
+        {accountDataDisplayState === "display" ? (<AccountData />) : accountDataDisplayState === "account data receiving error occured" ? (<p
         className={styles["scan-header__error-message-paragraph"]}>Произошла ошибка при загрузке данных об<br />использованных компаниях и о лимите по компаниям.<br />
-        Попробуйте перезагрузить страницу</p>) : accountDataDisplayState === "waiting to receive account data" && (<Loader loaderPosition="header" />)}
+        Попробуйте перезагрузить страницу</p>) : accountDataDisplayState === "waiting to get account data" && (<Loader loaderPosition="header" />)}
       </div>
       <UserPersonalData />
     </div>

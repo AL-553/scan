@@ -29,13 +29,13 @@ function Loader({ loaderPosition }: { loaderPosition: string } ): JSX.Element {
     }
   }, [location.pathname]);
   useEffect(() => {
-    if(accountDataDisplayState === "display" || accountDataDisplayState === "received error") {
+    if(accountDataDisplayState === "display" || accountDataDisplayState === "account data receiving error occured") {
       dispatch(resetLoaderAnimationState());
     }
   }, [accountDataDisplayState]);
   useEffect(() => {
     if(signInState === "not signed in (responseData = \"401\")" || signInState === "not signed in (wrong login)" || signInState === "not signed in (wrong password)" ||
-    signInState === "received signing in error" || signInState === "received sign in state getting error") {
+    signInState === "signing in error occured" || signInState === "sign in state receiving error occured") {
       dispatch(resetLoaderAnimationState());
     }
   }, [signInState]);
